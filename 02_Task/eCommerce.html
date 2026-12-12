@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronics Shop - Online Shopping</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f5f5f5;
+            color: #333;
+             display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+           
+        }
+
+        header {
+            color: rgb(24, 24, 24);
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #464545;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        section {
+            padding: 25px;
+        }
+
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        article {
+            background: white;
+            padding: 15px;
+            width: 250px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        article img {
+            width: 100%;
+            height: 160px;
+            object-fit: contain;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+        }
+
+        th, td {
+            border: 1px solid #999;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #2874a6;
+            color: white;
+        }
+
+        form {
+            background: white;
+            padding: 20px;
+            max-width: 500px;
+            margin: auto;
+            border-radius: 10px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0 15px;
+        }
+
+        button {
+            background: #2874a6;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        footer {
+            color: rgb(10, 10, 10);
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Electronics Shop</h1>
+        <p>Your One-Stop Online Shopping Store</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#comparison">Compare</a>
+        <a href="#order">Order Now</a>
+    </nav>
+
+    <main>
+
+        <!-- Products Section -->
+        <section id="products">
+            <h2>Our Products</h2>
+
+            <div class="products">
+
+                <article>
+                    <img src="Assets/headphone.jpg"
+                         alt="Wireless Headphones">
+                    <h3>Wireless Headphones</h3>
+                    <p class="price">₹1,499</p>
+                    <p>High-quality wireless headphones with clear sound.</p>
+                    <p>Category: Electronics</p>
+                </article>
+
+                <article>
+                    <img src="Assets/smartwatch.jpg"
+                         alt="Smart Watch">
+                    <h3>Smart Watch</h3>
+                    <p class="price">₹2,499</p>
+                    <p>Smart watch with fitness tracking features.</p>
+                    <p>Category: Accessories</p>
+                </article>
+
+                <article>
+                    <img src="Assets/shoes.jpg"
+                         alt="Sports Shoes">
+                    <h3>Sports Shoes</h3>
+                    <p class="price">₹1,999</p>
+                    <p>Comfortable shoes suitable for daily activities.</p>
+                    <p>Category: Footwear</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Product Comparison Table -->
+        <section id="comparison">
+            <h2>Product Comparison</h2>
+
+            <table>
+                <tr>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Category</th>
+                    <th>Warranty</th>
+                </tr>
+
+                <tr>
+                    <td>Wireless Headphones</td>
+                    <td>₹1,499</td>
+                    <td>Electronics</td>
+                    <td>1 Year</td>
+                </tr>
+
+                <tr>
+                    <td>Smart Watch</td>
+                    <td>₹2,499</td>
+                    <td>Accessories</td>
+                    <td>1 Year</td>
+                </tr>
+
+                <tr>
+                    <td>Sports Shoes</td>
+                    <td>₹1,999</td>
+                    <td>Footwear</td>
+                    <td>No Warranty</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Registration and Order Form -->
+        <section id="order">
+            <h2>Customer Registration & Order Form</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="Enter phone number" required>
+
+                <label for="product">Select Product:</label>
+                <select id="product" name="product">
+                    <option>Wireless Headphones</option>
+                    <option>Smart Watch</option>
+                    <option>Sports Shoes</option>
+                </select>
+
+                <label for="quantity">Quantity:</label>
+                <input type="number" id="quantity" name="quantity"
+                       min="1" value="1">
+
+                <label for="address">Delivery Address:</label>
+                <textarea id="address" name="address"
+                          rows="4" placeholder="Enter your address"></textarea>
+
+                <button type="submit">Place Order</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Electronics Shop. All Rights Reserved.</p>
+        <p>Contact: support@electronicsshop.com</p>
+    </footer>
+
+</body>
+</html>
