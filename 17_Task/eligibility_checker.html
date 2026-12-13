@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Eligibility Checker - JavaScript Conditionals &amp; Dialog Box</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="page-header">
+        <h1>Examination &amp; Admission Eligibility Checker</h1>
+        <p>Marwadi University (FCA) &bull; JavaScript Conditional Statements &amp; Dialog Box</p>
+    </header>
+
+    <main class="container">
+        <section class="card rules-card">
+            <h2>Eligibility Criteria</h2>
+            <ul>
+                <li><strong>Minimum Age:</strong> 17 years or above</li>
+                <li><strong>Minimum Attendance:</strong> 75% or above (for End-Semester Examination)</li>
+                <li><strong>Minimum Marks:</strong> 45% or above (Qualifying / Internal Score)</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Check Student Eligibility</h2>
+            <form id="eligibilityForm">
+                <div class="input-group">
+                    <label for="studentName">Student Name</label>
+                    <input type="text" id="studentName" placeholder="e.g., Riya Saryam" required>
+                </div>
+
+                <div class="form-grid">
+                    <div class="input-group">
+                        <label for="age">Age (Years)</label>
+                        <input type="number" id="age" min="10" max="80" placeholder="e.g., 19" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="attendance">Attendance Percentage (%)</label>
+                        <input type="number" id="attendance" min="0" max="100" step="0.1" placeholder="e.g., 88" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="marks">Marks Percentage (%)</label>
+                        <input type="number" id="marks" min="0" max="100" step="0.1" placeholder="e.g., 89" required>
+                    </div>
+                </div>
+
+                <div class="btn-row">
+                    <button type="submit" class="btn-primary">Check Eligibility (Show Dialog Box)</button>
+                    <button type="button" id="fillEligible" class="btn-secondary">Sample: Eligible</button>
+                    <button type="button" id="fillIneligible" class="btn-outline">Sample: Not Eligible</button>
+                </div>
+            </form>
+
+            <div id="statusOutput" class="status-box hidden" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Riya Saryam &bull; Examination &amp; Admission Eligibility Checker (BWD Practical 17)</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

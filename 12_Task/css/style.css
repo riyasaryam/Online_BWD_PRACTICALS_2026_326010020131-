@@ -1,0 +1,233 @@
+/* ======================================================
+   Task 12: CSS Box Model, Borders, Margins, Padding,
+            Text Effects & CSS Selectors for Admission Form
+   ====================================================== */
+
+/* Universal Selector & Box Model */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #0f2b5b 0%, #1d4e89 50%, #0081a7 100%);
+    min-height: 100vh;
+    padding: 36px 16px;
+    color: #1e293b;
+}
+
+.page-wrapper {
+    max-width: 820px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border-radius: 16px;
+    border: 3px solid #fbbf24;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.28);
+    overflow: hidden;
+}
+
+/* ID Selector + Text Effects */
+#admission-header {
+    background: linear-gradient(120deg, #0b1f44, #153e75);
+    color: #ffffff;
+    text-align: center;
+    padding: 34px 24px;
+    border-bottom: 4px solid #f59e0b;
+}
+
+.uni-tag {
+    display: inline-block;
+    background-color: rgba(251, 191, 36, 0.2);
+    color: #fde68a;
+    border: 1px solid #fbbf24;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+#admission-header h1 {
+    font-size: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    text-shadow: 2px 3px 8px rgba(0, 0, 0, 0.45);
+    margin-bottom: 8px;
+}
+
+#admission-header p {
+    color: #cbd5e1;
+    font-size: 1rem;
+    letter-spacing: 0.4px;
+}
+
+/* Container Spacing (Padding & Margin) */
+.form-container {
+    padding: 30px 32px;
+}
+
+/* Fieldset Box Model */
+.form-section {
+    border: 2px solid #cbd5e1;
+    border-left: 6px solid #153e75;
+    border-radius: 10px;
+    padding: 22px 20px;
+    margin-bottom: 24px;
+    background-color: #f8fafc;
+}
+
+.form-section legend {
+    font-weight: 700;
+    color: #0f2b5b;
+    background-color: #e0f2fe;
+    border: 1px solid #7dd3fc;
+    padding: 5px 14px;
+    border-radius: 20px;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+/* Descendant Selector */
+.form-group > label {
+    display: block;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 6px;
+    font-size: 0.92rem;
+}
+
+/* Attribute & Grouping Selectors */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 11px 14px;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 0.96rem;
+    font-family: inherit;
+    background-color: #ffffff;
+    color: #0f172a;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Pseudo-class Selectors (:focus, :hover) */
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+input[type="date"]:focus,
+input[type="number"]:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #0077b6;
+    box-shadow: 0 0 0 4px rgba(0, 119, 182, 0.16);
+}
+
+/* Radio & Checkbox Pill Controls */
+.choice-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-top: 4px;
+}
+
+.choice-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #ffffff;
+    border: 1.5px solid #94a3b8;
+    border-radius: 8px;
+    padding: 7px 12px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.choice-pill:hover {
+    border-color: #153e75;
+    background-color: #eff6ff;
+}
+
+/* Declaration Box */
+.declaration-box {
+    background-color: #fffbeb;
+    border: 1.5px dashed #f59e0b;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-bottom: 24px;
+    font-size: 0.92rem;
+    color: #78350f;
+}
+
+.declaration-box input[type="checkbox"] {
+    margin-right: 8px;
+    transform: scale(1.15);
+}
+
+/* Action Buttons */
+.button-bar {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.btn-submit,
+.btn-reset {
+    padding: 13px 28px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-submit {
+    background: linear-gradient(135deg, #153e75, #0077b6);
+    color: #ffffff;
+    border: none;
+    box-shadow: 0 6px 15px rgba(0, 119, 182, 0.3);
+}
+
+.btn-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 119, 182, 0.42);
+}
+
+.btn-reset {
+    background-color: #f1f5f9;
+    color: #334155;
+    border: 2px solid #cbd5e1;
+}
+
+.btn-reset:hover {
+    background-color: #e2e8f0;
+}
+
+.form-footer {
+    background-color: #0f2b5b;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 16px;
+    font-size: 0.88rem;
+}

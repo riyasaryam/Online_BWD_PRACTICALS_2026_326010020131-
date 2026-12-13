@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marwadi University Location - HTML5 Geolocation &amp; Iframe</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f4f7fb;
+            color: #1e293b;
+            margin: 0;
+            line-height: 1.65;
+        }
+        header {
+            background: linear-gradient(135deg, #153e75, #0077b6);
+            color: #ffffff;
+            text-align: center;
+            padding: 32px 16px;
+        }
+        main {
+            max-width: 960px;
+            margin: 28px auto;
+            padding: 0 16px;
+        }
+        section {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 12px rgba(15, 43, 91, 0.08);
+        }
+        h2 {
+            color: #153e75;
+            border-bottom: 2px solid #0077b6;
+            padding-bottom: 8px;
+            margin-top: 0;
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 14px;
+            margin-top: 12px;
+        }
+        .info-box {
+            background: #eef4fb;
+            padding: 14px;
+            border-left: 4px solid #153e75;
+            border-radius: 6px;
+        }
+        button {
+            background-color: #153e75;
+            color: #ffffff;
+            border: none;
+            padding: 11px 20px;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            margin-right: 10px;
+            margin-top: 8px;
+        }
+        button:hover {
+            background-color: #0077b6;
+        }
+        #geoOutput {
+            margin-top: 16px;
+            padding: 16px;
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+        }
+        iframe {
+            width: 100%;
+            height: 380px;
+            border: 2px solid #cbd5e1;
+            border-radius: 10px;
+        }
+        footer {
+            background: #102c50;
+            color: #ffffff;
+            text-align: center;
+            padding: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Marwadi University &mdash; College Information &amp; Location</h1>
+        <p>Faculty of Computer Applications (FCA) &bull; NAAC A+ Accredited &bull; Rajkot, Gujarat</p>
+    </header>
+
+    <main>
+        <!-- College Overview -->
+        <section>
+            <h2>1. About Marwadi University</h2>
+            <p>
+                <strong>Marwadi University</strong> is a premier NAAC A+ accredited private university
+                located in Rajkot, Gujarat. Its <strong>Faculty of Computer Applications (FCA)</strong>
+                offers industry-focused BCA, Online BCA, BCA (Hons.), B.Sc. IT, and MCA programs with
+                modern coding labs, global certifications, and strong placement support.
+            </p>
+            <div class="info-grid">
+                <div class="info-box">
+                    <strong>Campus Address:</strong><br>
+                    Rajkot-Morbi Highway, Gauridad, Rajkot &ndash; 360003, Gujarat
+                </div>
+                <div class="info-box">
+                    <strong>Campus Coordinates:</strong><br>
+                    Latitude: 22.36758&deg; N<br>
+                    Longitude: 70.79573&deg; E
+                </div>
+                <div class="info-box">
+                    <strong>Official BCA Portal:</strong><br>
+                    <a href="https://www.marwadiuniversity.ac.in/bca-main-course/" target="_blank" rel="noopener noreferrer">marwadiuniversity.ac.in/bca-main-course/</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- HTML5 Geolocation API -->
+        <section>
+            <h2>2. HTML5 Geolocation &mdash; Detect Location &amp; Distance to Campus</h2>
+            <p>
+                Click the button below to use the <strong>HTML5 Geolocation API</strong>
+                (<code>navigator.geolocation.getCurrentPosition()</code>) to detect your live coordinates
+                and calculate the approximate distance to Marwadi University, Rajkot.
+            </p>
+
+            <button type="button" onclick="getUserLocation()">&#128205; Detect My Live Location</button>
+            <button type="button" onclick="showCollegeLocation()">&#127979; Show Marwadi University Coordinates</button>
+
+            <div id="geoOutput">
+                <strong>Marwadi University Campus Coordinates:</strong><br>
+                Latitude: <code>22.36758</code> | Longitude: <code>70.79573</code><br>
+                <em>Click &ldquo;Detect My Live Location&rdquo; above to check your current position via HTML5 Geolocation.</em>
+            </div>
+        </section>
+
+        <!-- Iframe Map Section -->
+        <section>
+            <h2>3. Embedded Campus Map Using <code>&lt;iframe&gt;</code></h2>
+            <p>Interactive Google Map of Marwadi University, Rajkot embedded directly inside this webpage:</p>
+
+            <iframe
+                title="Marwadi University Campus Location Map"
+                src="https://maps.google.com/maps?q=Marwadi%20University%20Rajkot%20Gujarat&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+            </iframe>
+        </section>
+
+        <!-- Purpose of Using an Iframe -->
+        <section>
+            <h2>4. Purpose of Using an <code>&lt;iframe&gt;</code></h2>
+            <p>
+                An <strong><code>&lt;iframe&gt;</code> (Inline Frame)</strong> is an HTML5 element used to
+                embed another HTML document, interactive map, video, or external web application directly
+                within the current webpage.
+            </p>
+            <ul>
+                <li><strong>Seamless External Integration:</strong> Allows embedding interactive content such as Google Maps, YouTube videos, calendars, or PDFs without redirecting users away from the college website.</li>
+                <li><strong>Independent Browsing Context:</strong> Content inside an <code>&lt;iframe&gt;</code> runs in its own isolated document context, preventing style and script conflicts with the parent page.</li>
+                <li><strong>Security &amp; Sandboxing:</strong> The HTML5 <code>sandbox</code> and <code>referrerpolicy</code> attributes let developers restrict permissions (like scripts or popups) for untrusted embedded pages.</li>
+                <li><strong>Performance Optimization:</strong> Using <code>loading="lazy"</code> defers loading the embedded frame until the user scrolls near it, speeding up initial page load.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Marwadi University &mdash; Geolocation &amp; Iframe Practical by Riya Saryam (BWD Practical 10)</p>
+    </footer>
+
+    <script>
+        const COLLEGE_LAT = 22.36758;
+        const COLLEGE_LNG = 70.79573;
+
+        function calculateDistanceKm(lat1, lon1, lat2, lon2) {
+            const R = 6371;
+            const dLat = (lat2 - lat1) * Math.PI / 180;
+            const dLon = (lon2 - lon1) * Math.PI / 180;
+            const a = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+                      Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) *
+                      Math.sin(dLon / 2) * Math.sin(dLon / 2);
+            return (R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a))).toFixed(2);
+        }
+
+        function showCollegeLocation() {
+            document.getElementById("geoOutput").innerHTML =
+                "<strong>Marwadi University, Rajkot:</strong><br>" +
+                "Latitude: <code>" + COLLEGE_LAT + "&deg; N</code> | " +
+                "Longitude: <code>" + COLLEGE_LNG + "&deg; E</code><br>" +
+                "Plus Code: <code>7JJG9Q9W+27</code> &mdash; Rajkot-Morbi Highway, Gauridad, Rajkot, Gujarat 360003.";
+        }
+
+        function getUserLocation() {
+            const output = document.getElementById("geoOutput");
+            if (!navigator.geolocation) {
+                output.innerHTML = "<strong>Notice:</strong> Geolocation is not supported by your browser.";
+                return;
+            }
+            output.innerHTML = "Requesting your location via HTML5 Geolocation API...";
+            navigator.geolocation.getCurrentPosition(
+                function (position) {
+                    const userLat = position.coords.latitude.toFixed(5);
+                    const userLng = position.coords.longitude.toFixed(5);
+                    const accuracy = Math.round(position.coords.accuracy);
+                    const distance = calculateDistanceKm(position.coords.latitude, position.coords.longitude, COLLEGE_LAT, COLLEGE_LNG);
+
+                    output.innerHTML =
+                        "<strong>Your Live Location Detected:</strong><br>" +
+                        "Latitude: <code>" + userLat + "&deg;</code> | Longitude: <code>" + userLng + "&deg;</code> (Accuracy: &plusmn;" + accuracy + " m)<br>" +
+                        "<strong>Approximate Distance to Marwadi University, Rajkot:</strong> <code>" + distance + " km</code>";
+                },
+                function (error) {
+                    let msg = "Unable to retrieve your location.";
+                    if (error.code === error.PERMISSION_DENIED) {
+                        msg = "Location permission was denied. Please allow location access in your browser.";
+                    } else if (error.code === error.POSITION_UNAVAILABLE) {
+                        msg = "Location information is currently unavailable.";
+                    } else if (error.code === error.TIMEOUT) {
+                        msg = "The request to get your location timed out.";
+                    }
+                    output.innerHTML = "<strong>Geolocation Message:</strong> " + msg +
+                        "<br><small>Marwadi University Reference Location: 22.36758&deg; N, 70.79573&deg; E</small>";
+                },
+                { enableHighAccuracy: true, timeout: 10000 }
+            );
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Result &amp; Grade Calculator - JavaScript</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="page-header">
+        <h1>BCA Semester 1 &mdash; Result &amp; Grade Calculator</h1>
+        <p>Marwadi University (FCA) &bull; JavaScript Variables, Operators, Conditionals &amp; Functions</p>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Enter Subject Marks (Out of 100)</h2>
+            <form id="marksForm">
+                <div class="input-group">
+                    <label for="studentName">Student Name</label>
+                    <input type="text" id="studentName" placeholder="e.g., Riya Saryam" required>
+                </div>
+
+                <div class="marks-grid">
+                    <div class="input-group">
+                        <label for="sub1">05BC3101 &ndash; Mathematics 1</label>
+                        <input type="number" id="sub1" min="0" max="100" placeholder="0 - 100" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="sub2">05BC3102 &ndash; Computer Organization</label>
+                        <input type="number" id="sub2" min="0" max="100" placeholder="0 - 100" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="sub3">05BC3103 &ndash; Programming in C</label>
+                        <input type="number" id="sub3" min="0" max="100" placeholder="0 - 100" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="sub4">05BC3104 &ndash; Basics of Web Dev (BWD)</label>
+                        <input type="number" id="sub4" min="0" max="100" placeholder="0 - 100" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="sub5">05BC3105 &ndash; Environmental Science</label>
+                        <input type="number" id="sub5" min="0" max="100" placeholder="0 - 100" required>
+                    </div>
+                </div>
+
+                <div class="btn-row">
+                    <button type="submit" class="btn-primary">Calculate Result &amp; Grade</button>
+                    <button type="button" id="sampleBtn" class="btn-secondary">Fill Sample (Riya Saryam)</button>
+                    <button type="reset" id="resetBtn" class="btn-outline">Clear</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Dynamic Result Output Panel -->
+        <section id="resultBox" class="card result-card hidden" aria-live="polite">
+            <h2>Result Summary</h2>
+            <div id="resultContent"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Riya Saryam &bull; JavaScript Result Calculator (BWD Practical 16)</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

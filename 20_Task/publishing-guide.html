@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Publishing &amp; Web Server Guide | Task 20</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-navy sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Riya<span class="text-warning">Saryam</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="siteNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About &amp; College</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="publishing-guide.html">Publishing Guide</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-banner text-white py-5">
+        <div class="container">
+            <h1 class="fw-bold">Steps to Upload &amp; Publish a Website on a Web Server</h1>
+            <p class="lead mb-0 opacity-75">Complete deployment checklist for publishing this multi-page site and accessing it in a browser</p>
+        </div>
+    </header>
+
+    <main class="container py-5">
+        <!-- Step 1: Folder Organization -->
+        <div class="card border-0 shadow-sm p-4 mb-4">
+            <h2 class="section-title mb-3">Step 1: Prepare &amp; Organize the Project Folder</h2>
+            <p>Ensure the default entry file is named <code>index.html</code> (case-sensitive on Linux web servers) and all internal links use relative paths:</p>
+            <pre class="bg-dark text-light p-3 rounded-3 mb-0"><code>20_Task/
+├── index.html             &lt;-- Main entry page loaded automatically by web servers
+├── about.html             &lt;-- About Riya &amp; Marwadi University BCA
+├── projects.html          &lt;-- Interactive JS project showcase
+├── contact.html           &lt;-- Validated contact page
+├── publishing-guide.html  &lt;-- This publishing instructions page
+├── PUBLISHING_STEPS.md    &lt;-- Markdown reference guide
+├── css/
+│   └── style.css          &lt;-- Shared external CSS3 stylesheet
+├── js/
+│   └── main.js            &lt;-- Shared JavaScript interactivity
+└── assets/                &lt;-- Optimized images (lowercase filenames, no spaces)</code></pre>
+        </div>
+
+        <!-- Step 2: Test Locally -->
+        <div class="card border-0 shadow-sm p-4 mb-4">
+            <h2 class="section-title mb-3">Step 2: Test Locally Before Uploading</h2>
+            <ol class="mb-0">
+                <li>Open <code>index.html</code> in Chrome, Edge, or Firefox (or run a local server such as <code>python -m http.server 8000</code>).</li>
+                <li>Verify every navigation link, image, CSS file, Bootstrap layout (desktop &amp; mobile via DevTools), and JavaScript feature works without console errors.</li>
+                <li>Check that all filenames match their exact case in HTML <code>href</code> and <code>src</code> attributes.</li>
+            </ol>
+        </div>
+
+        <!-- Step 3: Upload Options -->
+        <div class="card border-0 shadow-sm p-4 mb-4">
+            <h2 class="section-title mb-3">Step 3: Upload the Website to a Web Server</h2>
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <div class="p-3 bg-light rounded-3 h-100 border">
+                        <h5 class="fw-bold text-primary">Option A: GitHub Pages (Free)</h5>
+                        <ol class="small mb-0">
+                            <li>Initialize Git and push the project folder to a GitHub repository (<code>git add .</code>, <code>git commit</code>, <code>git push</code>).</li>
+                            <li>Open repository <strong>Settings &rarr; Pages</strong>.</li>
+                            <li>Under <em>Source</em>, choose <strong>Deploy from a branch</strong>, select <code>main</code> and root folder (or <code>/docs</code>), then click <strong>Save</strong>.</li>
+                            <li>GitHub builds and publishes the live URL at <code>https://&lt;username&gt;.github.io/&lt;repo-name&gt;/</code>.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <div class="p-3 bg-light rounded-3 h-100 border">
+                        <h5 class="fw-bold text-success">Option B: Traditional Web Hosting (cPanel / FTP)</h5>
+                        <ol class="small mb-0">
+                            <li>Register a domain name (e.g., <code>riyasaryam.com</code>) and purchase shared/cloud hosting.</li>
+                            <li>Connect via <strong>FTP / SFTP</strong> (using FileZilla) with your host IP, username, password, and port 21/22, or open cPanel <strong>File Manager</strong>.</li>
+                            <li>Upload all files and folders (<code>index.html</code>, <code>css/</code>, <code>js/</code>, <code>assets/</code>) into the server's web root directory (usually <code>public_html/</code> or <code>www/</code>).</li>
+                            <li>Enable free <strong>SSL/TLS (HTTPS)</strong> using Let's Encrypt in cPanel.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <div class="p-3 bg-light rounded-3 h-100 border">
+                        <h5 class="fw-bold text-warning">Option C: Netlify / Vercel (Instant Deploy)</h5>
+                        <ol class="small mb-0">
+                            <li>Sign in to <strong>Netlify</strong> or <strong>Vercel</strong> with your GitHub account.</li>
+                            <li>Drag and drop the <code>20_Task</code> folder onto Netlify Drop (or import the GitHub repo).</li>
+                            <li>The platform automatically provisions global CDN hosting and HTTPS SSL certificates within seconds.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 4: Access in Web Browser -->
+        <div class="card border-0 shadow-sm p-4">
+            <h2 class="section-title mb-3">Step 4: Access &amp; Verify Through a Web Browser</h2>
+            <ol class="mb-3">
+                <li><strong>DNS Resolution:</strong> When you type the URL (e.g., <code>https://iamriyasaryam.github.io/Online_BWD_PRACTICALS_2026_326010020131-/20_Task/</code>) in Chrome, Edge, or Safari, DNS translates the domain name to the web server's IP address.</li>
+                <li><strong>HTTP/HTTPS Request:</strong> The browser sends an HTTPS GET request to the server, which serves <code>index.html</code> along with linked CSS, JS, and image assets.</li>
+                <li><strong>Final Live Audit:</strong> Open the live URL on both desktop and mobile devices, verify the padlock (HTTPS) icon, test every page route (<code>about.html</code>, <code>projects.html</code>, <code>contact.html</code>), and confirm zero 404 errors.</li>
+            </ol>
+            <a href="index.html" class="btn btn-primary align-self-start">&larr; Return to Home Page</a>
+        </div>
+    </main>
+
+    <footer class="bg-navy text-white py-4">
+        <div class="container text-center small">
+            &copy; <span id="year">2026</span> Riya Saryam &bull; Web Publishing Guide (BWD Practical 20)
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MU Innovate 2026 - College Event Multimedia Page</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f4f7fb;
+            color: #1e293b;
+            margin: 0;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #0f2b5b, #0077b6);
+            color: #ffffff;
+            text-align: center;
+            padding: 30px 16px;
+        }
+        main {
+            max-width: 900px;
+            margin: 28px auto;
+            padding: 0 16px;
+        }
+        section {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 14px rgba(15, 43, 91, 0.08);
+        }
+        h2 {
+            color: #0f2b5b;
+            border-bottom: 2px solid #0077b6;
+            padding-bottom: 8px;
+            margin-top: 0;
+        }
+        figure {
+            margin: 0;
+            text-align: center;
+        }
+        figure img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            border: 3px solid #e2e8f0;
+        }
+        figcaption {
+            margin-top: 10px;
+            font-size: 0.95rem;
+            color: #475569;
+        }
+        audio, video {
+            width: 100%;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+        .media-controls {
+            margin-top: 12px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        button {
+            background-color: #0f2b5b;
+            color: #ffffff;
+            border: none;
+            padding: 9px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.95rem;
+        }
+        button:hover {
+            background-color: #0077b6;
+        }
+        footer {
+            background-color: #0f2b5b;
+            color: #e2e8f0;
+            text-align: center;
+            padding: 18px;
+            margin-top: 32px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>MU Innovate 2026 &mdash; Annual College Tech Fest</h1>
+        <p>Faculty of Computer Applications (FCA) &bull; Marwadi University, Rajkot, Gujarat</p>
+    </header>
+
+    <main>
+        <!-- Event Photograph Section -->
+        <section>
+            <h2>1. Event Photograph &amp; Overview</h2>
+            <p>
+                <strong>MU Innovate 2026</strong> brings together BCA, MCA, and IT students for
+                coding marathons, web design showcases, tech talks, and project exhibitions.
+            </p>
+            <figure>
+                <img src="assets/event_photo.png" alt="MU Innovate 2026 College Event Banner Photograph" width="900" height="480">
+                <figcaption>Official Poster &amp; Event Banner &mdash; MU Innovate 2026, Marwadi University, Rajkot</figcaption>
+            </figure>
+        </section>
+
+        <!-- Promotional Audio Section -->
+        <section>
+            <h2>2. Promotional Event Audio Jingle</h2>
+            <p>Listen to our official promotional audio anthem using the HTML5 audio player controls below:</p>
+
+            <audio id="promoAudio" controls preload="metadata">
+                <source src="assets/event_promo.wav" type="audio/wav">
+                Your browser does not support the HTML5 <code>&lt;audio&gt;</code> element.
+            </audio>
+
+            <div class="media-controls">
+                <button type="button" onclick="document.getElementById('promoAudio').play()">&#9654; Play Audio</button>
+                <button type="button" onclick="document.getElementById('promoAudio').pause()">&#10074;&#10074; Pause Audio</button>
+                <button type="button" onclick="let a=document.getElementById('promoAudio'); a.currentTime=0; a.play();">&#8635; Replay</button>
+            </div>
+        </section>
+
+        <!-- Event Video Section -->
+        <section>
+            <h2>3. Event Highlight Video</h2>
+            <p>Watch the college event highlight video with full play, pause, volume, and fullscreen controls:</p>
+
+            <video id="eventVideo" controls preload="metadata" poster="assets/video_poster.png">
+                <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+                <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm" type="video/webm">
+                Your browser does not support the HTML5 <code>&lt;video&gt;</code> element.
+            </video>
+
+            <div class="media-controls">
+                <button type="button" onclick="document.getElementById('eventVideo').play()">&#9654; Play Video</button>
+                <button type="button" onclick="document.getElementById('eventVideo').pause()">&#10074;&#10074; Pause Video</button>
+                <button type="button" onclick="let v=document.getElementById('eventVideo'); v.muted=!v.muted;">&#128263; Toggle Mute</button>
+                <button type="button" onclick="let v=document.getElementById('eventVideo'); v.currentTime=0; v.play();">&#8635; Restart Video</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Marwadi University &mdash; College Event Multimedia Page by Riya Saryam (BWD Practical 08)</p>
+    </footer>
+
+</body>
+</html>

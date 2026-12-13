@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuraPods Studio Pro - Interactive CSS Product Showcase</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Styled Sticky Navigation Bar with Animated Underlines -->
+    <header class="navbar-wrapper">
+        <nav class="navbar">
+            <a href="#hero" class="logo">Aura<span>Audio</span></a>
+            <ul class="nav-links">
+                <li><a href="#hero" class="active">Overview</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#filters">Image Studio</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+            </ul>
+            <a href="#pricing" class="nav-cta">Pre-Order Now</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Product Section with Keyframe Floating Animation -->
+        <section id="hero" class="hero">
+            <div class="hero-text">
+                <span class="pulse-badge">NEW 2026 EDITION</span>
+                <h1>AuraPods Studio Pro</h1>
+                <p class="lead-dropcap">
+                    Engineered for programmers, creators, and music lovers. Experience ultra-clear
+                    Adaptive Active Noise Cancellation, 48-hour battery life, and zero-latency
+                    spatial audio for deep focus coding sessions.
+                </p>
+                <div class="hero-actions">
+                    <a href="#pricing" class="btn-primary">Buy for &#8377;7,999</a>
+                    <a href="#filters" class="btn-ghost">Explore Visual Modes</a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="product-stage">
+                    <img src="assets/product_headset.svg" alt="AuraPods Studio Pro Wireless Headset" class="floating-product">
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Grid using :nth-child, ::before & Transitions -->
+        <section id="features" class="section">
+            <h2 class="section-title">Why Developers &amp; Creators Love It</h2>
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <h3>Adaptive ANC 2.0</h3>
+                    <p>Blocks up to 46dB of ambient noise so you stay in the flow during coding and online lectures.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>48-Hour Battery</h3>
+                    <p>Rapid USB-C fast charging delivers 6 hours of playback from just a 10-minute charge.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Dual-Device Multipoint</h3>
+                    <p>Switch seamlessly between your laptop IDE, Zoom classes, and smartphone without re-pairing.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Cloud-Soft Ear Cushions</h3>
+                    <p>Breathable memory-foam cushions engineered for marathon study and development sessions.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- CSS Image Manipulation Gallery (Filters, Hover Zoom, Clip-Path) -->
+        <section id="filters" class="section dark-band">
+            <h2 class="section-title light">Interactive CSS Image Manipulation Studio</h2>
+            <p class="section-sub">Hover over each preview card to trigger live CSS <code>filter</code>, <code>transform</code>, and <code>transition</code> effects!</p>
+
+            <div class="gallery-grid">
+                <figure class="img-card filter-zoom">
+                    <div class="img-frame">
+                        <img src="assets/product_headset.svg" alt="Midnight Cobalt Finish">
+                    </div>
+                    <figcaption><strong>Scale &amp; Rotate Zoom</strong> (<code>transform: scale(1.12) rotate(-2deg)</code>)</figcaption>
+                </figure>
+
+                <figure class="img-card filter-mono">
+                    <div class="img-frame">
+                        <img src="assets/product_headset.svg" alt="Graphite Monochrome Filter">
+                    </div>
+                    <figcaption><strong>Grayscale to Vivid</strong> (<code>filter: grayscale(100%) &rarr; 0%</code>)</figcaption>
+                </figure>
+
+                <figure class="img-card filter-hue">
+                    <div class="img-frame">
+                        <img src="assets/product_headset.svg" alt="Neon Cyber Edition">
+                    </div>
+                    <figcaption><strong>Hue-Rotate &amp; Contrast</strong> (<code>filter: hue-rotate(110deg) saturate(1.4)</code>)</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Pure CSS Interactive Edition Selector using :checked Pseudo-Class -->
+        <section id="pricing" class="section">
+            <h2 class="section-title">Choose Your Edition</h2>
+            <div class="pricing-grid">
+                <div class="price-card">
+                    <h3>Standard Edition</h3>
+                    <p class="price">&#8377;5,999</p>
+                    <ul>
+                        <li>36-Hour Battery Life</li>
+                        <li>Hybrid Noise Cancellation</li>
+                        <li>Carrying Pouch Included</li>
+                    </ul>
+                    <a href="#hero" class="btn-primary">Select Standard</a>
+                </div>
+
+                <div class="price-card featured">
+                    <h3>Studio Pro (Recommended)</h3>
+                    <p class="price">&#8377;7,999</p>
+                    <ul>
+                        <li>48-Hour Battery + Fast Charge</li>
+                        <li>Adaptive ANC 2.0 + Spatial Audio</li>
+                        <li>Hard Shell Travel Case + Aux Cable</li>
+                    </ul>
+                    <a href="#hero" class="btn-primary">Select Studio Pro</a>
+                </div>
+
+                <div class="price-card">
+                    <h3>Student Bundle</h3>
+                    <p class="price">&#8377;6,499</p>
+                    <ul>
+                        <li>Studio Pro Features</li>
+                        <li>Verified Student Discount</li>
+                        <li>2-Year Extended Warranty</li>
+                    </ul>
+                    <a href="#hero" class="btn-primary">Select Student</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 AuraAudio Product Showcase &bull; Built by Riya Saryam (CSS Pseudo-Classes, Pseudo-Elements, Animations &amp; Image Manipulation &mdash; BWD Practical 15)</p>
+    </footer>
+
+</body>
+</html>

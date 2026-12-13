@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MU TechFest 2026 - Event Registration</title>
+</head>
+<body>
+
+    <header>
+        <h1>MU TechFest 2026 &mdash; Registration Webpage</h1>
+        <p>Faculty of Computer Applications (FCA), Marwadi University, Rajkot</p>
+        <p><a href="event.html">&larr; Back to Event Details Page</a></p>
+        <hr>
+    </header>
+
+    <main>
+        <form action="#" method="get" onsubmit="alert('Thank you for registering for MU TechFest 2026!'); return false;">
+            <fieldset>
+                <legend><strong>Participant Registration Details</strong></legend>
+
+                <p>
+                    <label for="fullname">Full Name:</label><br>
+                    <input type="text" id="fullname" name="fullname" placeholder="e.g., Riya Saryam" required>
+                </p>
+
+                <p>
+                    <label for="enrollment">Enrollment / Student ID:</label><br>
+                    <input type="text" id="enrollment" name="enrollment" placeholder="e.g., 326010020131" required>
+                </p>
+
+                <p>
+                    <label for="email">Email Address:</label><br>
+                    <input type="email" id="email" name="email" placeholder="iamriyasaryam@gmail.com" required>
+                </p>
+
+                <p>
+                    <label for="track">Select Event Track:</label><br>
+                    <select id="track" name="track" required>
+                        <option value="">-- Choose Competition --</option>
+                        <option value="web">Web Designing Challenge</option>
+                        <option value="coding">Coding &amp; Debugging Sprint</option>
+                        <option value="quiz">Technical Quiz Competition</option>
+                        <option value="exhibition">AI &amp; Cloud Project Exhibition</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="mode">Participation Mode:</label><br>
+                    <input type="radio" id="online" name="mode" value="Online" checked>
+                    <label for="online">Online Mode</label>
+                    <input type="radio" id="campus" name="mode" value="On-Campus">
+                    <label for="campus">On-Campus (Rajkot)</label>
+                </p>
+
+                <p>
+                    <button type="submit">Complete Registration</button>
+                    <button type="reset">Reset Form</button>
+                </p>
+            </fieldset>
+        </form>
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 MU TechFest &mdash; Marwadi University</p>
+    </footer>
+
+</body>
+</html>

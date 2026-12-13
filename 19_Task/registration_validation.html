@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form with JavaScript Validation</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="page-header">
+        <h1>Student Registration Portal</h1>
+        <p>Marwadi University (FCA) &bull; HTML5, CSS3 &amp; Custom JavaScript Validation</p>
+    </header>
+
+    <main class="container">
+        <section class="form-card">
+            <h2>Create Your Student Account</h2>
+            <p class="hint">All fields are validated using custom JavaScript functions and live events before submission.</p>
+
+            <form id="registrationForm" novalidate>
+                <div class="grid-2">
+                    <div class="field-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" name="fullName" placeholder="e.g., Riya Saryam">
+                        <small class="msg" id="fullNameMsg"></small>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" placeholder="iamriyasaryam@gmail.com">
+                        <small class="msg" id="emailMsg"></small>
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <div class="field-group">
+                        <label for="password">Password *</label>
+                        <input type="password" id="password" name="password" placeholder="Min 8 chars, Upper, Lower, Digit, Symbol">
+                        <div class="strength-bar"><span id="strengthFill"></span></div>
+                        <small class="msg" id="passwordMsg"></small>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="confirmPassword">Confirm Password *</label>
+                        <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Re-enter password">
+                        <small class="msg" id="confirmPasswordMsg"></small>
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <div class="field-group">
+                        <label for="phone">Mobile Number (10 Digits) *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="9876543210" maxlength="10">
+                        <small class="msg" id="phoneMsg"></small>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="dob">Date of Birth *</label>
+                        <input type="date" id="dob" name="dob">
+                        <small class="msg" id="dobMsg"></small>
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <div class="field-group">
+                        <label>Gender *</label>
+                        <div class="radio-row">
+                            <label><input type="radio" name="gender" value="Female"> Female</label>
+                            <label><input type="radio" name="gender" value="Male"> Male</label>
+                            <label><input type="radio" name="gender" value="Other"> Other</label>
+                        </div>
+                        <small class="msg" id="genderMsg"></small>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="course">Select Course *</label>
+                        <select id="course" name="course">
+                            <option value="">-- Choose a Course --</option>
+                            <option value="Online BCA">Online BCA (3 Years)</option>
+                            <option value="BCA Regular">BCA Regular (3 Years)</option>
+                            <option value="BCA Hons.">BCA (Hons.) (4 Years)</option>
+                            <option value="MCA">MCA (2 Years)</option>
+                        </select>
+                        <small class="msg" id="courseMsg"></small>
+                    </div>
+                </div>
+
+                <div class="field-group">
+                    <label for="address">Residential Address *</label>
+                    <textarea id="address" name="address" rows="3" placeholder="Enter your full address (minimum 10 characters)"></textarea>
+                    <small class="msg" id="addressMsg"></small>
+                </div>
+
+                <div class="field-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="terms">
+                        I agree to the Marwadi University student registration terms and privacy guidelines.
+                    </label>
+                    <small class="msg" id="termsMsg"></small>
+                </div>
+
+                <div class="btn-row">
+                    <button type="submit" class="btn-primary">Validate &amp; Register</button>
+                    <button type="reset" id="resetBtn" class="btn-outline">Reset Form</button>
+                </div>
+            </form>
+
+            <!-- Success Banner -->
+            <div id="successBanner" class="success-banner hidden" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Riya Saryam &bull; Student Registration Form Validation (BWD Practical 19)</p>
+    </footer>
+
+    <script src="js/validation.js"></script>
+</body>
+</html>

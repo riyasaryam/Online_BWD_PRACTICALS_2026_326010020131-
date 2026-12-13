@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 Canvas &amp; SVG Graphics - Marwadi University</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f4f7fb;
+            color: #1e293b;
+            margin: 0;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #153e75;
+            color: #ffffff;
+            text-align: center;
+            padding: 28px 16px;
+        }
+        main {
+            max-width: 960px;
+            margin: 28px auto;
+            padding: 0 16px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+            gap: 24px;
+        }
+        section {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            text-align: center;
+        }
+        h2 {
+            color: #153e75;
+            margin-top: 0;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 10px;
+        }
+        canvas {
+            border: 2px solid #153e75;
+            border-radius: 8px;
+            background-color: #f8fafc;
+            max-width: 100%;
+            height: auto;
+        }
+        .svg-box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 12px;
+        }
+        footer {
+            text-align: center;
+            background: #102c50;
+            color: #ffffff;
+            padding: 16px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>HTML5 Canvas &amp; SVG Graphics</h1>
+        <p>Drawing Basic Shapes on Canvas &amp; Creating a College Logo with SVG</p>
+    </header>
+
+    <main>
+        <!-- Part 1: HTML5 Canvas -->
+        <section>
+            <h2>1. HTML5 Canvas &mdash; Basic Shapes</h2>
+            <p>Drawn dynamically using JavaScript <code>CanvasRenderingContext2D</code>: Rectangle, Circle, Line, and Text.</p>
+            <canvas id="shapesCanvas" width="420" height="320">
+                Your browser does not support the HTML5 Canvas element.
+            </canvas>
+        </section>
+
+        <!-- Part 2: Inline SVG College Logo -->
+        <section>
+            <h2>2. SVG Graphic &mdash; College Logo Emblem</h2>
+            <p>Scalable Vector Graphic representing <strong>Marwadi University &mdash; FCA</strong>.</p>
+            <div class="svg-box">
+                <svg viewBox="0 0 320 320" width="300" height="300" role="img" aria-label="Marwadi University FCA SVG College Logo">
+                    <defs>
+                        <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#153e75"/>
+                            <stop offset="100%" stop-color="#0077b6"/>
+                        </linearGradient>
+                        <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#f59e0b"/>
+                            <stop offset="100%" stop-color="#fbbf24"/>
+                        </linearGradient>
+                    </defs>
+
+                    <!-- Outer Circle Crest -->
+                    <circle cx="160" cy="160" r="148" fill="#eef4fb" stroke="#153e75" stroke-width="6"/>
+                    <circle cx="160" cy="160" r="136" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="6 4"/>
+
+                    <!-- University Shield -->
+                    <path d="M90 85 L230 85 L230 170 C230 225 160 262 160 262 C160 262 90 225 90 170 Z"
+                          fill="url(#shieldGrad)" stroke="#0f2b5b" stroke-width="4"/>
+
+                    <!-- Graduation Cap Icon -->
+                    <polygon points="160,104 208,124 160,144 112,124" fill="url(#goldGrad)"/>
+                    <rect x="142" y="138" width="36" height="14" rx="4" fill="#fbbf24"/>
+                    <line x1="208" y1="124" x2="208" y2="152" stroke="#fbbf24" stroke-width="3"/>
+                    <circle cx="208" cy="155" r="4" fill="#fbbf24"/>
+
+                    <!-- Monogram MU / FCA -->
+                    <text x="160" y="192" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+                          font-size="34" font-weight="800" fill="#ffffff" letter-spacing="2">MU</text>
+                    <text x="160" y="218" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+                          font-size="14" font-weight="700" fill="#fcbf49" letter-spacing="2">FCA &bull; BCA</text>
+
+                    <!-- Bottom Banner Ribbon -->
+                    <rect x="65" y="255" width="190" height="32" rx="16" fill="#153e75" stroke="#f59e0b" stroke-width="2"/>
+                    <text x="160" y="276" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+                          font-size="12" font-weight="bold" fill="#ffffff">MARWADI UNIVERSITY</text>
+
+                    <!-- Top Accreditation Label -->
+                    <text x="160" y="60" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif"
+                          font-size="13" font-weight="bold" fill="#153e75" letter-spacing="1.5">NAAC A+ ACCREDITED</text>
+                </svg>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Riya Saryam &bull; HTML5 Canvas &amp; SVG Practical (BWD Practical 09)</p>
+    </footer>
+
+    <script>
+        const canvas = document.getElementById("shapesCanvas");
+        const ctx = canvas.getContext("2d");
+
+        // 1. Draw a Filled & Stroked Rectangle
+        ctx.fillStyle = "#1d4ed8";
+        ctx.fillRect(30, 35, 140, 85);
+        ctx.strokeStyle = "#0f2b5b";
+        ctx.lineWidth = 3;
+        ctx.strokeRect(30, 35, 140, 85);
+
+        // Label for Rectangle
+        ctx.fillStyle = "#ffffff";
+        ctx.font = "bold 14px Segoe UI, Arial, sans-serif";
+        ctx.fillText("Rectangle", 65, 82);
+
+        // 2. Draw a Circle
+        ctx.beginPath();
+        ctx.arc(300, 80, 48, 0, Math.PI * 2);
+        ctx.fillStyle = "#f59e0b";
+        ctx.fill();
+        ctx.lineWidth = 3;
+        ctx.strokeStyle = "#b45309";
+        ctx.stroke();
+
+        // Label for Circle
+        ctx.fillStyle = "#0f2b5b";
+        ctx.font = "bold 14px Segoe UI, Arial, sans-serif";
+        ctx.fillText("Circle", 280, 85);
+
+        // 3. Draw Lines (Horizontal & Diagonal Accent Lines)
+        ctx.beginPath();
+        ctx.moveTo(30, 175);
+        ctx.lineTo(390, 175);
+        ctx.strokeStyle = "#0077b6";
+        ctx.lineWidth = 4;
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.moveTo(30, 195);
+        ctx.lineTo(210, 225);
+        ctx.lineTo(390, 195);
+        ctx.strokeStyle = "#10b981";
+        ctx.lineWidth = 3;
+        ctx.stroke();
+
+        ctx.fillStyle = "#334155";
+        ctx.font = "13px Segoe UI, Arial, sans-serif";
+        ctx.fillText("Straight & Connected Lines", 132, 165);
+
+        // 4. Draw Styled Canvas Text
+        ctx.font = "bold 24px Segoe UI, Arial, sans-serif";
+        ctx.fillStyle = "#153e75";
+        ctx.fillText("Marwadi University", 95, 272);
+
+        ctx.font = "italic 14px Segoe UI, Arial, sans-serif";
+        ctx.fillStyle = "#475569";
+        ctx.fillText("HTML5 Canvas Demo — Riya Saryam", 95, 298);
+    </script>
+
+</body>
+</html>

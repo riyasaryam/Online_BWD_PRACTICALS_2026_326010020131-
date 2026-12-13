@@ -1,0 +1,47 @@
+/* Task 13: Custom CSS complementing Bootstrap 5 Grid */
+
+.bg-mu {
+    background-color: #0f2b5b !important;
+}
+
+.brand-badge {
+    display: inline-block;
+    background-color: #f59e0b;
+    color: #0f2b5b;
+    padding: 2px 8px;
+    border-radius: 6px;
+    margin-right: 6px;
+    font-weight: 800;
+}
+
+.hero-banner {
+    background: linear-gradient(135deg, #0f2b5b 0%, #1d4e89 60%, #0077b6 100%);
+}
+
+.section-heading {
+    color: #0f2b5b;
+    font-weight: 700;
+    border-bottom: 3px solid #f59e0b;
+    padding-bottom: 8px;
+}
+
+.hover-card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.hover-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(15, 43, 91, 0.14) !important;
+}
+
+.footer-link {
+    color: #cbd5e1;
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    color: #fbbf24;
+    text-decoration: underline;
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#78350f"/><stop offset="100%" stop-color="#d97706"/></linearGradient></defs>
+  <rect width="400" height="240" fill="url(#bg)"/>
+  <ellipse cx="200" cy="152" rx="110" ry="48" fill="#92400e"/>
+  <ellipse cx="200" cy="134" rx="102" ry="42" fill="#fef3c7" stroke="#f59e0b" stroke-width="4"/>
+  <circle cx="165" cy="126" r="9" fill="#ea580c"/><circle cx="215" cy="136" r="10" fill="#f97316"/>
+  <circle cx="240" cy="120" r="8" fill="#16a34a"/><circle cx="185" cy="144" r="7" fill="#16a34a"/>
+  <circle cx="145" cy="140" r="7" fill="#dc2626"/><circle cx="202" cy="116" r="8" fill="#eab308"/>
+  <text x="200" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#fef3c7">ROYAL VEG DUM BIRYANI</text>
+</svg>

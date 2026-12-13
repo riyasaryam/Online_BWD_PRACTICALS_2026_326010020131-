@@ -1,0 +1,60 @@
+/* Task 20: Shared Custom CSS3 for Multi-Page Personal & College Website */
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #1e293b;
+}
+
+.bg-navy {
+    background-color: #0f2b5b !important;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #0b1f44 0%, #153e75 55%, #0077b6 100%);
+    border-bottom: 4px solid #f59e0b;
+}
+
+.page-banner {
+    background: linear-gradient(120deg, #0f2b5b 0%, #0077b6 100%);
+    border-bottom: 4px solid #f59e0b;
+}
+
+.hero-avatar {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border: 6px solid #fbbf24;
+}
+
+.section-title {
+    color: #0f2b5b;
+    font-weight: 700;
+    border-left: 5px solid #f59e0b;
+    padding-left: 12px;
+}
+
+.project-card {
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(15, 43, 91, 0.14) !important;
+}
+
+.project-thumb {
+    height: 210px;
+    object-fit: cover;
+}
+
+.footer-link {
+    color: #cbd5e1;
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    color: #fbbf24;
+    text-decoration: underline;
+}

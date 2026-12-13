@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 Student Registration Form - Marwadi University</title>
+</head>
+<body>
+
+    <header>
+        <h1>Marwadi University &mdash; Student Registration Form</h1>
+        <p>Faculty of Computer Applications (FCA) | Online BCA Admission Portal</p>
+        <hr>
+    </header>
+
+    <main>
+        <form action="#" method="post" autocomplete="on" onsubmit="alert('Registration Form Submitted Successfully!'); return false;">
+            <fieldset>
+                <legend><strong>Personal &amp; Account Information</strong></legend>
+
+                <p>
+                    <label for="fullname"><strong>Full Name:</strong></label><br>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name (e.g., Riya Saryam)" minlength="3" maxlength="60" required>
+                </p>
+
+                <p>
+                    <label for="email"><strong>Email Address:</strong></label><br>
+                    <input type="email" id="email" name="email" placeholder="iamriyasaryam@gmail.com" required>
+                </p>
+
+                <p>
+                    <label for="password"><strong>Create Password:</strong></label><br>
+                    <input type="password" id="password" name="password" placeholder="Minimum 8 characters" minlength="8" required>
+                </p>
+
+                <p>
+                    <strong>Gender:</strong><br>
+                    <input type="radio" id="female" name="gender" value="Female" required>
+                    <label for="female">Female</label>
+
+                    <input type="radio" id="male" name="gender" value="Male">
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="other" name="gender" value="Other">
+                    <label for="other">Other</label>
+                </p>
+
+                <p>
+                    <label for="dob"><strong>Date of Birth:</strong></label><br>
+                    <input type="date" id="dob" name="dob" max="2010-12-31" required>
+                </p>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend><strong>Academic &amp; Location Details</strong></legend>
+
+                <p>
+                    <label for="city"><strong>City:</strong></label><br>
+                    <input list="city-list" id="city" name="city" placeholder="Select or type your city" required>
+                    <datalist id="city-list">
+                        <option value="Bhopal">
+                        <option value="Rajkot">
+                        <option value="Ahmedabad">
+                        <option value="Indore">
+                        <option value="Surat">
+                        <option value="Mumbai">
+                        <option value="Pune">
+                        <option value="New Delhi">
+                    </datalist>
+                </p>
+
+                <p>
+                    <label for="course"><strong>Select Course:</strong></label><br>
+                    <select id="course" name="course" required>
+                        <option value="">-- Choose a Program --</option>
+                        <option value="online-bca">Online BCA (Bachelor of Computer Applications)</option>
+                        <option value="bca-regular">BCA Regular (3 Years)</option>
+                        <option value="bca-hons">BCA (Hons.) (4 Years)</option>
+                        <option value="bsc-it">B.Sc. Information Technology</option>
+                        <option value="mca">MCA (Master of Computer Applications)</option>
+                    </select>
+                </p>
+
+                <p>
+                    <strong>Hobbies &amp; Interests:</strong><br>
+                    <input type="checkbox" id="hobby-coding" name="hobbies" value="Coding">
+                    <label for="hobby-coding">Coding &amp; Web Development</label><br>
+
+                    <input type="checkbox" id="hobby-badminton" name="hobbies" value="Badminton">
+                    <label for="hobby-badminton">Playing Badminton</label><br>
+
+                    <input type="checkbox" id="hobby-art" name="hobbies" value="Drawing & Painting">
+                    <label for="hobby-art">Drawing &amp; Painting</label><br>
+
+                    <input type="checkbox" id="hobby-reading" name="hobbies" value="Reading Books">
+                    <label for="hobby-reading">Reading Books</label><br>
+
+                    <input type="checkbox" id="hobby-music" name="hobbies" value="Music">
+                    <label for="hobby-music">Listening to Music</label>
+                </p>
+
+                <p>
+                    <label for="address"><strong>Full Residential Address:</strong></label><br>
+                    <textarea id="address" name="address" rows="4" cols="45" placeholder="Enter your complete street address, city, state, and PIN code" required></textarea>
+                </p>
+            </fieldset>
+
+            <br>
+
+            <p>
+                <input type="submit" value="Register Now">
+                <input type="reset" value="Clear Form">
+            </p>
+        </form>
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 Marwadi University &mdash; HTML5 Registration Form by Riya Saryam (BWD Practical 07)</p>
+    </footer>
+
+</body>
+</html>

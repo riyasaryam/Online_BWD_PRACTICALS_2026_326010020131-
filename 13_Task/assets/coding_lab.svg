@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360">
+  <rect width="600" height="360" fill="#0f172a"/>
+  <rect x="70" y="55" width="460" height="225" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="4"/>
+  <circle cx="98" cy="78" r="7" fill="#ef4444"/><circle cx="120" cy="78" r="7" fill="#f59e0b"/><circle cx="142" cy="78" r="7" fill="#10b981"/>
+  <text x="95" y="128" font-family="Consolas, monospace" font-size="20" fill="#38bdf8">&lt;section class="bca-lab"&gt;</text>
+  <text x="120" y="164" font-family="Consolas, monospace" font-size="18" fill="#fbbf24">const skills = ["HTML5", "CSS3", "JS"];</text>
+  <text x="120" y="198" font-family="Consolas, monospace" font-size="18" fill="#34d399">buildFuture("Marwadi University FCA");</text>
+  <text x="95" y="234" font-family="Consolas, monospace" font-size="20" fill="#38bdf8">&lt;/section&gt;</text>
+  <rect x="235" y="280" width="130" height="18" fill="#64748b"/>
+  <rect x="180" y="298" width="240" height="12" rx="6" fill="#94a3b8"/>
+  <text x="300" y="342" text-anchor="middle" font-family="Segoe UI, Arial" font-size="16" font-weight="bold" fill="#e2e8f0">MODERN CODING &amp; AI LABS</text>
+</svg>

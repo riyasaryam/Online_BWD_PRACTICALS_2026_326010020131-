@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BCA Subject Information Explorer - JavaScript Arrays &amp; Events</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="page-header">
+        <h1>Online BCA Subject Information Explorer</h1>
+        <p>Marwadi University (FCA) &bull; JavaScript Arrays, Functions &amp; Interactive Events</p>
+    </header>
+
+    <main class="container">
+        <!-- Quick Controls: Dropdown & Search -->
+        <section class="controls-bar">
+            <div class="control-item">
+                <label for="subjectSelect">Quick Select Subject:</label>
+                <select id="subjectSelect"></select>
+            </div>
+            <div class="control-item">
+                <label for="searchInput">Filter Subjects:</label>
+                <input type="text" id="searchInput" placeholder="Search by code, name, or topic (e.g., HTML, C, Math)">
+            </div>
+        </section>
+
+        <!-- Master-Detail Layout -->
+        <div class="explorer-layout">
+            <aside class="subject-list-panel">
+                <h2>Semester 1 Subjects</h2>
+                <ul id="subjectList" class="subject-list"></ul>
+            </aside>
+
+            <section id="subjectDetails" class="details-panel" aria-live="polite">
+                <!-- Populated dynamically via JavaScript -->
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Riya Saryam &bull; Subject Explorer using JS Arrays, Functions &amp; Events (BWD Practical 18)</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

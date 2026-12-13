@@ -1,0 +1,421 @@
+/* ======================================================
+   Task 15: Advanced CSS — Pseudo-classes, Pseudo-elements,
+            Transitions, Animations, Image Manipulation & Nav Styling
+   ====================================================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ::selection Pseudo-element */
+::selection {
+    background-color: #38bdf8;
+    color: #0f172a;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+    line-height: 1.65;
+}
+
+/* ==================== Navigation Styling ==================== */
+.navbar-wrapper {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(15, 23, 42, 0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(56, 189, 248, 0.25);
+}
+
+.navbar {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.logo {
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: #ffffff;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+}
+
+.logo span {
+    color: #38bdf8;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 24px;
+}
+
+.nav-links a {
+    position: relative;
+    color: #cbd5e1;
+    text-decoration: none;
+    font-weight: 600;
+    padding-bottom: 5px;
+    transition: color 0.3s ease;
+}
+
+/* ::after Pseudo-element for Animated Nav Underline */
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2.5px;
+    background: linear-gradient(90deg, #38bdf8, #818cf8);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #ffffff;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 100%;
+}
+
+.nav-cta {
+    background: linear-gradient(135deg, #0284c7, #6366f1);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 9px 18px;
+    border-radius: 24px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.nav-cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(56, 189, 248, 0.35);
+}
+
+/* ==================== Hero & Animations ==================== */
+.hero {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 60%, #0c4a6e 100%);
+    color: #ffffff;
+    padding: 68px 24px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-text,
+.hero-visual {
+    max-width: 540px;
+    margin: 0 auto;
+}
+
+.pulse-badge {
+    display: inline-block;
+    background: rgba(56, 189, 248, 0.18);
+    border: 1px solid #38bdf8;
+    color: #7dd3fc;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    animation: pulseGlow 2.4s infinite ease-in-out;
+}
+
+.hero h1 {
+    font-size: 2.9rem;
+    margin: 14px 0;
+    line-height: 1.15;
+}
+
+/* ::first-letter Pseudo-element */
+.lead-dropcap::first-letter {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #38bdf8;
+    float: left;
+    line-height: 1;
+    margin-right: 6px;
+}
+
+.lead-dropcap {
+    color: #cbd5e1;
+    margin-bottom: 24px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-ghost {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #38bdf8, #3b82f6);
+    color: #0f172a;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(56, 189, 248, 0.35);
+}
+
+.btn-primary:active {
+    transform: scale(0.97);
+}
+
+.btn-ghost {
+    border: 2px solid #7dd3fc;
+    color: #ffffff;
+}
+
+.btn-ghost:hover {
+    background-color: rgba(56, 189, 248, 0.16);
+}
+
+.floating-product {
+    width: 100%;
+    max-width: 440px;
+    border-radius: 24px;
+    filter: drop-shadow(0 20px 35px rgba(56, 189, 248, 0.25));
+    animation: floatY 4s ease-in-out infinite;
+}
+
+@keyframes floatY {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-14px); }
+}
+
+@keyframes pulseGlow {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.45); }
+    50% { box-shadow: 0 0 16px 4px rgba(56, 189, 248, 0.25); }
+}
+
+/* ==================== Sections & Pseudo-classes ==================== */
+.section {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 64px 24px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 36px;
+    position: relative;
+}
+
+/* ::after Decorative Underline */
+.section-title::after {
+    content: "";
+    display: block;
+    width: 72px;
+    height: 4px;
+    background: linear-gradient(90deg, #0284c7, #6366f1);
+    margin: 12px auto 0;
+    border-radius: 4px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.feature-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 26px 22px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* ::before Top Accent Bar */
+.feature-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: #0284c7;
+}
+
+/* :nth-child() Pseudo-class Color Variations */
+.feature-card:nth-child(2)::before { background: #6366f1; }
+.feature-card:nth-child(3)::before { background: #0d9488; }
+.feature-card:nth-child(4)::before { background: #f59e0b; }
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 30px rgba(15, 23, 42, 0.1);
+}
+
+.feature-card h3 {
+    margin-bottom: 10px;
+    color: #0f172a;
+}
+
+/* ==================== Image Manipulation Studio ==================== */
+.dark-band {
+    max-width: 100%;
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+.section-title.light {
+    color: #ffffff;
+}
+
+.section-sub {
+    text-align: center;
+    color: #94a3b8;
+    margin-top: -22px;
+    margin-bottom: 34px;
+}
+
+.gallery-grid {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 24px;
+}
+
+.img-card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 16px;
+    text-align: center;
+}
+
+.img-frame {
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.img-frame img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.45s ease, filter 0.45s ease;
+}
+
+/* Image Manipulation Hover Rules */
+.filter-zoom:hover img {
+    transform: scale(1.12) rotate(-2deg);
+}
+
+.filter-mono img {
+    filter: grayscale(100%) contrast(1.1);
+}
+
+.filter-mono:hover img {
+    filter: grayscale(0%) brightness(1.08);
+    transform: scale(1.06);
+}
+
+.filter-hue img {
+    filter: hue-rotate(110deg) saturate(1.4);
+}
+
+.filter-hue:hover img {
+    filter: hue-rotate(0deg) saturate(1.2);
+    transform: scale(1.06);
+}
+
+.img-card figcaption {
+    font-size: 0.9rem;
+    color: #cbd5e1;
+}
+
+/* ==================== Pricing Cards ==================== */
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.price-card {
+    background: #ffffff;
+    border: 2px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 30px 24px;
+    text-align: center;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.price-card:hover {
+    transform: translateY(-6px);
+    border-color: #38bdf8;
+}
+
+.price-card.featured {
+    border-color: #0284c7;
+    background: linear-gradient(180deg, #f0f9ff 0%, #ffffff 100%);
+    box-shadow: 0 12px 26px rgba(2, 132, 199, 0.14);
+}
+
+.price {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #0284c7;
+    margin: 14px 0;
+}
+
+.price-card ul {
+    list-style: none;
+    margin-bottom: 22px;
+}
+
+.price-card li {
+    padding: 6px 0;
+    border-bottom: 1px dashed #e2e8f0;
+}
+
+.price-card li::before {
+    content: "✓ ";
+    color: #10b981;
+    font-weight: bold;
+}
+
+.site-footer {
+    background: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 22px 16px;
+    font-size: 0.9rem;
+}

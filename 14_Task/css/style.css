@@ -1,0 +1,97 @@
+/* Task 14: Restaurant Menu — Gradients, Decorative Borders & Text Effects */
+
+body {
+    background: linear-gradient(180deg, #fffbf5 0%, #fef3e2 100%);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #292524;
+}
+
+.menu-hero {
+    background: radial-gradient(circle at top right, #ea580c 0%, #9a3412 45%, #431407 100%);
+    border-bottom: 5px solid #f59e0b;
+    box-shadow: 0 8px 24px rgba(67, 20, 7, 0.25);
+}
+
+.hero-pill {
+    display: inline-block;
+    border: 1.5px solid #fcd34d;
+    background: rgba(251, 191, 36, 0.18);
+    color: #fef3c7;
+    padding: 5px 16px;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero-title {
+    font-family: Georgia, "Times New Roman", serif;
+    text-shadow: 3px 4px 10px rgba(0, 0, 0, 0.45);
+    letter-spacing: 1px;
+    background: linear-gradient(90deg, #ffffff 0%, #fde68a 60%, #fbbf24 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-subtitle {
+    color: #ffedd5;
+    letter-spacing: 0.4px;
+}
+
+/* Category Header Banner */
+.category-banner {
+    background: linear-gradient(90deg, #7c2d12, #c2410c);
+    color: #ffffff;
+    padding: 14px 22px;
+    border-radius: 12px;
+    border-left: 8px solid #fbbf24;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    box-shadow: 0 4px 14px rgba(124, 45, 18, 0.18);
+}
+
+.category-title {
+    font-family: Georgia, serif;
+    font-size: 1.5rem;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.category-note {
+    font-size: 0.9rem;
+    color: #fed7aa;
+    font-style: italic;
+}
+
+/* Bootstrap Card Enhancements */
+.menu-card {
+    border: 2px solid #fed7aa;
+    border-radius: 16px;
+    overflow: hidden;
+    background: linear-gradient(180deg, #ffffff 0%, #fffaf5 100%);
+    box-shadow: 0 6px 18px rgba(124, 45, 18, 0.09);
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-6px);
+    border-color: #ea580c;
+    box-shadow: 0 14px 28px rgba(154, 52, 18, 0.18);
+}
+
+.price-tag {
+    background: linear-gradient(135deg, #ea580c, #b45309);
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 1.05rem;
+    padding: 4px 14px;
+    border-radius: 20px;
+    box-shadow: 0 2px 6px rgba(180, 83, 9, 0.3);
+}
+
+.menu-footer {
+    background: linear-gradient(135deg, #431407, #7c2d12);
+    border-top: 4px solid #f59e0b;
+}
